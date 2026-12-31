@@ -23,7 +23,7 @@ jobs:
     steps:
       - name: Install development tools
         run: |
-          dnf install -y git gawk diffutils tar gzip zstd binutils python3 cmake make glibc-common \
+          dnf install -y git gawk diffutils tar gzip zstd binutils python3 cmake make glibc-common glibc-gconv-extra \
             clang clang-tools-extra llvm lld compiler-rt libcxx-devel libcxx-static \
             libcxxabi-devel libcxxabi-static libunwind-devel gcc-c++ libstdc++-devel libasan libubsan
           curl -fsSL --retry 3 https://github.com/facebook/dotslash/releases/download/v0.5.9/dotslash-linux-musl.x86_64.tar.gz -o /tmp/dotslash.tar.gz
